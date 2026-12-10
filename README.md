@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![AstroSage Dashboard](AstroSage_Dashboard.png)
+![AstroSage Dashboard](AstroSage_Dashboard.webp.png)
 
 **Project type:** Data Analysis | **Data period:** December 2023 – January 2024  
 **Prepared by:** Sintu Kumar
